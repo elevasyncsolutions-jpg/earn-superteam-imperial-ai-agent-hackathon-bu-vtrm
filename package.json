@@ -1,0 +1,9 @@
+{
+  "name": "imperial-ai-agent-hackathon-bu",
+  "version": "1.0.0",
+  "description": "Imperial AI Agent Hackathon: Build the Agent Economy",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  }
+}
